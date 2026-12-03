@@ -1,0 +1,10 @@
+pyomo>=6.7
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pandapower>=2.14
+scikit-learn>=1.4
+jupyter
+# Solver IPOPT (não é pacote Python): instale com
+#   pip install idaes-pse && idaes get-extensions
+# ou, com conda: conda install -c conda-forge ipopt
