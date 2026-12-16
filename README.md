@@ -15,10 +15,12 @@ Os dois notebooks estão salvos já executados, com todas as saídas: dá para l
 
 ## Principais resultados
 
+Valores em unidades monetárias (UM).
+
 | Etapa | Resultado |
 | --- | --- |
-| 1 | Custo do dia de R$ 74.453; o limite da linha L12 custa R$ 163,70 por dia, mas eleva o preço nodal da Comunidade 2 às 22 h de 463 para 703 R$/MWh. |
-| 2 | Custo esperado de R$ 76.745; VSS de R$ 1.099 (1,4%) e EVPI de R$ 1.815 (2,4%); a rede define quais recursos oferecem reserva útil. |
+| 1 | Custo do dia de 74.453 UM; o limite da linha L12 custa 163,70 UM por dia, mas eleva o preço nodal da Comunidade 2 às 22 h de 463 para 703 UM/MWh. |
+| 2 | Custo esperado de 76.745 UM; VSS de 1.099 UM (1,4%) e EVPI de 1.815 UM (2,4%); a rede define quais recursos oferecem reserva útil. |
 
 ## Como rodar
 
